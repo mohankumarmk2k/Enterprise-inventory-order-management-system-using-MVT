@@ -254,8 +254,3 @@ Add an appropriate open-source license to this repository if you intend to distr
 
 Mohan Kumar
 
-GitHub Repository:
-
-{"fallbackMarkdown":"Enterprise Inventory & Order Management System — GitHub","reference":{"matched_text":"","prefix":null,"start_idx":7174,"end_idx":7324,"safe_urls":[],"refs":[],"alt":"Enterprise Inventory & Order Management System — GitHub","prompt_text":null,"type":"url","item":{"title":"Enterprise Inventory & Order Management System — GitHub","url":"https://github.com/mohankumarmk2k/Enterprise-inventory-order-management-system-using-MVT?utm_source=chatgpt.com","attribution":"github.com","pub_date":null,"snippet":null,"attribution_segments":null,"supporting_websites":[],"refs":[],"hue":null,"attributions":null},"title":"Enterprise Inventory & Order Management System — GitHub","layout":null,"logo":null},"showLoginRequiredCard":false}
-
-⭐ If you find this project useful, consider giving the repository a star.
